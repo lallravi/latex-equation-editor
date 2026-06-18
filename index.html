@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaTeX Equation Editor for Google Docs™ – by Ravi Lall</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #202124;
+      line-height: 1.7;
+    }
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #1a73e8, #0d47a1);
+      color: white;
+      text-align: center;
+      padding: 80px 24px 60px;
+    }
+    .hero-icon { font-size: 64px; margin-bottom: 16px; }
+    .hero h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+    .hero p { font-size: 18px; opacity: 0.9; max-width: 560px; margin: 0 auto 32px; }
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #1a73e8;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: box-shadow 0.2s;
+    }
+    .btn:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+    /* Features */
+    .section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 700;
+      color: #1a73e8;
+      margin-bottom: 40px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+    .feature-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 24px;
+      text-align: center;
+    }
+    .feature-icon { font-size: 36px; margin-bottom: 12px; }
+    .feature-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: #1a73e8; }
+    .feature-desc { font-size: 14px; color: #5f6368; }
+    /* Preview */
+    .preview-section {
+      background: #f8f9fa;
+      padding: 60px 24px;
+    }
+    .preview-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    /* About */
+    .about {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 60px 24px;
+      text-align: center;
+    }
+    .about h2 { font-size: 24px; font-weight: 700; color: #1a73e8; margin-bottom: 16px; }
+    .about p { font-size: 15px; color: #3c4043; margin-bottom: 12px; }
+    /* Links */
+    .links-bar {
+      background: #1a73e8;
+      padding: 20px 24px;
+      text-align: center;
+    }
+    .links-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      margin: 0 16px;
+      opacity: 0.9;
+    }
+    .links-bar a:hover { opacity: 1; text-decoration: underline; }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px 24px;
+      font-size: 12px;
+      color: #9aa0a6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-icon">∑</div>
+    <h1>LaTeX Equation Editor<br>for Google Docs™</h1>
+    <p>Write, preview, and insert beautiful mathematical equations into your documents — instantly.</p>
+    <a class="btn" href="https://workspace.google.com/marketplace/app/latex_equation_editor/412792905111" target="_blank">
+      Install Free on Google Workspace™
+    </a>
+  </div>
+
+  <!-- Features -->
+  <div class="section">
+    <div class="section-title">Everything you need for math in Google Docs™</div>
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Live Preview</div>
+        <div class="feature-desc">See your equation rendered in real time as you type LaTeX.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📐</div>
+        <div class="feature-title">50+ Templates</div>
+        <div class="feature-desc">Ready-made templates for calculus, algebra, physics, statistics, and more.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">Ω</div>
+        <div class="feature-title">Symbol Palette</div>
+        <div class="feature-desc">Greek letters, operators, relations, and arrows — click to insert.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🕐</div>
+        <div class="feature-title">Equation History</div>
+        <div class="feature-desc">Quickly reuse your last 20 equations without retyping.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <div class="feature-title">Color &amp; Size</div>
+        <div class="feature-desc">Choose equation color and size to match your document style.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">Privacy First</div>
+        <div class="feature-desc">No data collected or stored. Equations render via HTTPS and stay in your Doc.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="about">
+    <h2>About the Developer</h2>
+    <p>Hi, I'm <strong>Ravi Lall</strong> — an educator and developer building tools that make Google Workspace™ more powerful for students and teachers.</p>
+    <p>LaTeX Equation Editor was built to make inserting professional equations into Google Docs™ as simple as possible, with no learning curve beyond knowing LaTeX itself.</p>
+    <p>Questions or feedback? <a href="mailto:ravilalledu@gmail.com">ravilalledu@gmail.com</a></p>
+  </div>
+
+  <!-- Links bar -->
+  <div class="links-bar">
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./terms-of-service.html">Terms of Service</a>
+    <a href="./support.html">Support</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Ravi Lall &nbsp;·&nbsp;
+    Google Docs™ and Google Workspace™ are trademarks of Google LLC. This add-on is not affiliated with or endorsed by Google LLC.
+  </footer>
+
+</body>
+</html>
